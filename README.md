@@ -6,7 +6,7 @@
 
 Dhaka, Bangladesh · St. Gregory's High School & College
 
-[Official website](https://sakifuddin.github.io/) · [YouTube](https://www.youtube.com/@SakifUddinAhmed-Official) · [LinkedIn](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/) · [Facebook](https://www.facebook.com/sakif.ahmed.1650)
+[Official website](https://sakifuddin.github.io/) · [YouTube](https://www.youtube.com/@SakifUddinAhmed-Official) · [LinkedIn](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/) · [Facebook](https://www.facebook.com/sakifuddinahmed)
 
 </div>
 
@@ -52,7 +52,7 @@ A math-fair project that teaches a computer to hear. A second of sound becomes F
 - **Website:** [sakifuddin.github.io](https://sakifuddin.github.io/)
 - **YouTube:** [@SakifUddinAhmed-Official](https://www.youtube.com/@SakifUddinAhmed-Official)
 - **LinkedIn:** [Sakif Uddin Ahmed](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/)
-- **Facebook:** [sakif.ahmed.1650](https://www.facebook.com/sakif.ahmed.1650)
+- **Facebook:** [sakif.ahmed.1650](https://www.facebook.com/sakifuddinahmed)
 - **GitHub:** [@Sakifuddin](https://github.com/Sakifuddin)
 
 <div align="center">
