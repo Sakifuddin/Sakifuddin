@@ -2,23 +2,34 @@
 
 # Sakif Uddin Ahmed
 
-**Student researcher · Developer · Hobby debater**
+**Student researcher · Developer · Writer · Hobby debater · DIY science YouTuber**
 
-Dhaka, Bangladesh
+Dhaka, Bangladesh · St. Gregory's High School & College
 
-[Personal site](https://sakifuddin.github.io/) · [YouTube](https://www.youtube.com/@SakifUddinAhmed-Official) · [LinkedIn](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/) · [Facebook](https://www.facebook.com/sakif.ahmed.1650)
+[Official website](https://sakifuddin.github.io/) · [YouTube](https://www.youtube.com/@SakifUddinAhmed-Official) · [LinkedIn](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/) · [Facebook](https://www.facebook.com/sakif.ahmed.1650)
 
 </div>
 
 ---
 
-I turn curiosity into working things — a program that learns to recognise everyday sounds, DIY experiments on YouTube, and arguments I can defend on a debate stage.
+I turn questions into experiments, software and clear explanations. My interests span audio machine learning, Python, electronics, science communication, video editing, debate, writing, poetry and gardening.
 
 - **Independent researcher & developer** — Python, audio signal processing, classical machine learning and whatever electronics I can get my hands on.
-- **Hobby debater** — 4+ debate festivals, including international ones. Team GDC Robert at Josephite Debating Club Nationals 2026.
+- **Hobby debater** — I competed at JDC Nationals 2026 in the High School category with team GDC Robert.
 - **YouTuber** — DIY science, experiments and tutorials explained without the jargon: [@SakifUddinAhmed-Official](https://www.youtube.com/@SakifUddinAhmed-Official).
 - **Student** at St. Gregory's High School & College, Dhaka.
 - Working towards a **PhD** and a career doing science that helps people.
+- Open to research collaborations, part-time projects, internships and mentorship.
+
+## Skills
+
+| Area | Skills |
+| --- | --- |
+| **Code & AI** | Python (intermediate), other programming languages (basics), AI tools (moderate) |
+| **Visual craft** | Video editing, graphics and thumbnails |
+| **Speech & languages** | Parliamentary debate; Bangla, English and Hindi |
+| **Leading & organising** | Project management, team leadership and coordination |
+| **Learning** | Self-taught; quick to pick up new tools and topics |
 
 ## Featured project
 
@@ -28,9 +39,21 @@ A math-fair project that teaches a computer to hear. A second of sound becomes F
 
 [Case study](https://sakifuddin.github.io/sound-recognition-prototype/) · [Source code](https://github.com/Sakifuddin/sound-recognition-prototype)
 
-## What I'm open to
+## Debate record
 
-Research collaborations, part-time projects, internships and mentorship. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/).
+**JDC Nationals 2026** — Josephite Debating Club · High School category · Team **GDC Robert** with Srijon Saha and Mikaeel Fahmi.
+
+- 4 preliminary rounds: **1 win · 3 losses**
+- Speaker scores: 75 · 75 · 75 · 72 — **74.25 average**, joint 30th in the High School speaker tab
+- [Verified public record on Calico Tab](https://josephitedebatingclub.calicotab.com/nat26/participants/team/415923/)
+
+## Find me
+
+- **Website:** [sakifuddin.github.io](https://sakifuddin.github.io/)
+- **YouTube:** [@SakifUddinAhmed-Official](https://www.youtube.com/@SakifUddinAhmed-Official)
+- **LinkedIn:** [Sakif Uddin Ahmed](https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/)
+- **Facebook:** [sakif.ahmed.1650](https://www.facebook.com/sakif.ahmed.1650)
+- **GitHub:** [@Sakifuddin](https://github.com/Sakifuddin)
 
 <div align="center">
 
